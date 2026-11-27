@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Approved_Mentor_Profile</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Mentor_Status__c,"Approved"),OR(NOT(Is_Mentor__c),ISBLANK(Mentor_Capacity__c),ISBLANK(Adult_Attested_On__c)))</errorConditionFormula>
+    <errorMessage>An approved mentor needs mentor capability, a capacity and adult attestation.</errorMessage>
+</ValidationRule>

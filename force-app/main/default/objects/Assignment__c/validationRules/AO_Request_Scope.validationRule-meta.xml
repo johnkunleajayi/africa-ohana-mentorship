@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Request_Scope</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Request__c)),OR(Request__r.Programme__c &lt;&gt; Programme__c,Request__r.Requester__c &lt;&gt; Mentee__c))</errorConditionFormula>
+    <errorMessage>The originating request must belong to this programme and mentee.</errorMessage>
+</ValidationRule>

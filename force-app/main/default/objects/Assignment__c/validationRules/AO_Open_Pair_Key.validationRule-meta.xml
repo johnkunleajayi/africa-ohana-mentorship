@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Open_Pair_Key</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(NOT(OR(ISPICKVAL(Status__c,"Completed"),ISPICKVAL(Status__c,"Declined"),ISPICKVAL(Status__c,"Cancelled"),ISPICKVAL(Status__c,"Expired"))),Open_Pair_Key__c &lt;&gt; CASESAFEID(Programme__c) &amp; "|" &amp; CASESAFEID(Mentor__c) &amp; "|" &amp; CASESAFEID(Mentee__c),NOT(ISBLANK(Open_Pair_Key__c)))</errorConditionFormula>
+    <errorMessage>Live assignments require their canonical pair key; closed assignments must clear it.</errorMessage>
+</ValidationRule>

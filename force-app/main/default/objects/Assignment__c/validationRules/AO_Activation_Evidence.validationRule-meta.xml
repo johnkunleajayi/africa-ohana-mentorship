@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Activation_Evidence</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Status__c,"Active"),ISPICKVAL(Status__c,"Paused")),OR(ISBLANK(Mentor_Accepted_On__c),ISBLANK(Mentee_Accepted_On__c),ISBLANK(Started_On__c),AND(Programme__r.Coordinator_Approval_Required__c,ISBLANK(Coordinator_Approved_On__c)),NOT(ISPICKVAL(Mentor__r.Mentor_Status__c,"Approved")),ISBLANK(Mentee__r.Adult_Attested_On__c)))</errorConditionFormula>
+    <errorMessage>Activation requires accepted parties, start, approved mentor, adult mentee and configured coordinator approval.</errorMessage>
+</ValidationRule>

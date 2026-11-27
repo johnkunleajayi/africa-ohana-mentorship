@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Positive_Version</fullName>
+    <active>true</active>
+    <errorConditionFormula>Record_Version__c &lt; 1</errorConditionFormula>
+    <errorMessage>Record version must be at least one.</errorMessage>
+</ValidationRule>

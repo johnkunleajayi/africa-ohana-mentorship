@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Mentor_Eligibility</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Role__c,"Mentor"),OR(ISPICKVAL(Status__c,"Eligible"),ISPICKVAL(Status__c,"Active")),NOT(ISPICKVAL(Person__r.Mentor_Status__c,"Approved")))</errorConditionFormula>
+    <errorMessage>Eligible or active mentor enrolments require an approved mentor.</errorMessage>
+</ValidationRule>

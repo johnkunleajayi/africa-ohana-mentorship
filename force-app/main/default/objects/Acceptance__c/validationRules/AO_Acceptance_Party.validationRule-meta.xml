@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Acceptance_Party</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(AND(NOT(ISBLANK(Assignment__c)),Person__c &lt;&gt; Assignment__r.Mentor__c,Person__c &lt;&gt; Assignment__r.Mentee__c),AND(NOT(ISBLANK(Enrollment__c)),Person__c &lt;&gt; Enrollment__r.Person__c),AND(NOT(ISBLANK(Subject_Contact__c)),Person__c &lt;&gt; Subject_Contact__c))</errorConditionFormula>
+    <errorMessage>The acceptor must be a party to the selected scope.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Immutable_Relationships</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISNEW()),OR(ISCHANGED(Person__c),ISCHANGED(Programme__c),ISCHANGED(Role__c)))</errorConditionFormula>
+    <errorMessage>Identity and scope relationships cannot be changed; create a new scoped record.</errorMessage>
+</ValidationRule>

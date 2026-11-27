@@ -1,0 +1,1589 @@
+{
+  "fields": {
+    "Contact": {
+      "Professional_Title": {
+        "type": "Text",
+        "length": 120,
+        "unique": false
+      },
+      "Biography": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Career_Stage": {
+        "type": "Picklist",
+        "values": [
+          "Student",
+          "EarlyCareer",
+          "MidCareer",
+          "CareerTransition",
+          "Experienced"
+        ],
+        "default": null
+      },
+      "Primary_Language": {
+        "type": "Text",
+        "length": 35,
+        "unique": false
+      },
+      "Expertise_Summary": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Mentorship_Objectives": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Timezone": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Is_Mentor": {
+        "type": "Checkbox",
+        "defaultValue": "false"
+      },
+      "Is_Mentee": {
+        "type": "Checkbox",
+        "defaultValue": "false"
+      },
+      "Mentor_Status": {
+        "type": "Picklist",
+        "values": [
+          "Draft",
+          "UnderReview",
+          "Approved",
+          "Suspended",
+          "Rejected"
+        ],
+        "default": "Draft"
+      },
+      "Mentor_Capacity": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": null
+      },
+      "Adult_Attested_On": {
+        "type": "Date"
+      },
+      "Adult_Attestation_Version": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      }
+    },
+    "Programme__c": {
+      "Public_Title": {
+        "type": "Text",
+        "length": 160,
+        "unique": false
+      },
+      "Public_Summary": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Delivery_Model": {
+        "type": "Picklist",
+        "values": [
+          "Cohort",
+          "Continuous"
+        ],
+        "default": null
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Draft",
+          "Open",
+          "Paused",
+          "Closed"
+        ],
+        "default": "Draft"
+      },
+      "Start_Date": {
+        "type": "Date"
+      },
+      "End_Date": {
+        "type": "Date"
+      },
+      "Enrollment_Start": {
+        "type": "Date"
+      },
+      "Enrollment_End": {
+        "type": "Date"
+      },
+      "Coordinator_Approval_Required": {
+        "type": "Checkbox",
+        "defaultValue": "false"
+      },
+      "Participant_Limit": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": null
+      },
+      "Default_Mentor_Capacity": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": null
+      }
+    },
+    "Enrollment__c": {
+      "Person": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Enrollments"
+      },
+      "Programme": {
+        "type": "Lookup",
+        "referenceTo": "Programme__c",
+        "relationshipName": "Enrollments"
+      },
+      "Role": {
+        "type": "Picklist",
+        "values": [
+          "Mentor",
+          "Mentee"
+        ],
+        "default": null
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Submitted",
+          "Review",
+          "Eligible",
+          "Ineligible",
+          "Active",
+          "Withdrawn",
+          "Completed"
+        ],
+        "default": "Submitted"
+      },
+      "Eligibility_Reason_Code": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Programme_Mentor_Cap": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": null
+      },
+      "Scope_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Record_Version": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "1"
+      }
+    },
+    "Mentor_Application__c": {
+      "Applicant": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Mentor_Applications"
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Draft",
+          "Submitted",
+          "InReview",
+          "NeedsInformation",
+          "Approved",
+          "Rejected",
+          "Withdrawn"
+        ],
+        "default": "Draft"
+      },
+      "Submission_Version": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "1"
+      },
+      "Reviewer": {
+        "type": "Lookup",
+        "referenceTo": "User",
+        "relationshipName": "AO_Reviewed_Applications"
+      },
+      "Decision_Reason": {
+        "type": "Text",
+        "length": 255,
+        "unique": false
+      },
+      "Submitted_On": {
+        "type": "DateTime"
+      },
+      "Decided_On": {
+        "type": "DateTime"
+      },
+      "Evidence_Summary": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      }
+    },
+    "Public_Mentor__c": {
+      "Public_Name": {
+        "type": "Text",
+        "length": 160,
+        "unique": false
+      },
+      "Public_Title": {
+        "type": "Text",
+        "length": 120,
+        "unique": false
+      },
+      "Public_Biography": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Expertise_Summary": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Primary_Language": {
+        "type": "Text",
+        "length": 35,
+        "unique": false
+      },
+      "Public_Slug": {
+        "type": "Text",
+        "length": 120,
+        "unique": true
+      },
+      "Publication_Status": {
+        "type": "Picklist",
+        "values": [
+          "Hidden",
+          "Published"
+        ],
+        "default": "Hidden"
+      },
+      "Valid_Until": {
+        "type": "DateTime"
+      },
+      "Source_Contact": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Public_Mentor_Profiles"
+      },
+      "Consent_Version": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Publication_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      }
+    },
+    "Match_Request__c": {
+      "Requester": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Match_Requests"
+      },
+      "Preferred_Mentor": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Preferred_Mentor_Requests"
+      },
+      "Programme": {
+        "type": "Lookup",
+        "referenceTo": "Programme__c",
+        "relationshipName": "Match_Requests"
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Submitted",
+          "Reviewing",
+          "Proposed",
+          "Fulfilled",
+          "Declined",
+          "Withdrawn",
+          "Expired"
+        ],
+        "default": "Submitted"
+      },
+      "Open_Request_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Command_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Record_Version": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "1"
+      },
+      "Objectives": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      }
+    },
+    "Assignment__c": {
+      "Mentor": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Mentor_Assignments"
+      },
+      "Mentee": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Mentee_Assignments"
+      },
+      "Programme": {
+        "type": "Lookup",
+        "referenceTo": "Programme__c",
+        "relationshipName": "Assignments"
+      },
+      "Request": {
+        "type": "Lookup",
+        "referenceTo": "Match_Request__c",
+        "relationshipName": "Assignments"
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Reserved",
+          "AwaitingAcceptance",
+          "AwaitingApproval",
+          "Active",
+          "Paused",
+          "Completed",
+          "Declined",
+          "Cancelled",
+          "Expired"
+        ],
+        "default": "Reserved"
+      },
+      "Reserved_Until": {
+        "type": "DateTime"
+      },
+      "Mentor_Accepted_On": {
+        "type": "DateTime"
+      },
+      "Mentee_Accepted_On": {
+        "type": "DateTime"
+      },
+      "Coordinator_Approved_On": {
+        "type": "DateTime"
+      },
+      "Started_On": {
+        "type": "DateTime"
+      },
+      "Closed_On": {
+        "type": "DateTime"
+      },
+      "Open_Pair_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Command_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Record_Version": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "1"
+      }
+    },
+    "Agreement_Version__c": {
+      "Purpose": {
+        "type": "Picklist",
+        "values": [
+          "ServiceTerms",
+          "Mentorship",
+          "DirectoryConsent"
+        ],
+        "default": null
+      },
+      "Version": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Body": {
+        "type": "LongTextArea",
+        "length": 131072,
+        "visibleLines": 4
+      },
+      "Content_Hash": {
+        "type": "Text",
+        "length": 64,
+        "unique": false
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Draft",
+          "Published",
+          "Retired"
+        ],
+        "default": "Draft"
+      },
+      "Effective_From": {
+        "type": "Date"
+      }
+    },
+    "Acceptance__c": {
+      "Person": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Acceptances"
+      },
+      "Version": {
+        "type": "Lookup",
+        "referenceTo": "Agreement_Version__c",
+        "relationshipName": "Acceptances"
+      },
+      "Assignment": {
+        "type": "Lookup",
+        "referenceTo": "Assignment__c",
+        "relationshipName": "Acceptances"
+      },
+      "Enrollment": {
+        "type": "Lookup",
+        "referenceTo": "Enrollment__c",
+        "relationshipName": "Acceptances"
+      },
+      "Subject_Contact": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Subject_Acceptances"
+      },
+      "Action": {
+        "type": "Picklist",
+        "values": [
+          "Accept",
+          "Withdraw"
+        ],
+        "default": null
+      },
+      "Accepted_At": {
+        "type": "DateTime"
+      },
+      "Content_Hash": {
+        "type": "Text",
+        "length": 64,
+        "unique": false
+      },
+      "Event_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      }
+    },
+    "Goal__c": {
+      "Assignment": {
+        "type": "Lookup",
+        "referenceTo": "Assignment__c",
+        "relationshipName": "Goals"
+      },
+      "Mentee": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Goals"
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Proposed",
+          "Active",
+          "Achieved",
+          "Deferred",
+          "Cancelled"
+        ],
+        "default": "Proposed"
+      },
+      "Visibility": {
+        "type": "Picklist",
+        "values": [
+          "Shared",
+          "Self"
+        ],
+        "default": "Self"
+      },
+      "Progress": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "0"
+      },
+      "Record_Version": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "1"
+      },
+      "Title": {
+        "type": "Text",
+        "length": 160,
+        "unique": false
+      },
+      "Description": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Target_Date": {
+        "type": "Date"
+      }
+    },
+    "Goal_Update__c": {
+      "Goal": {
+        "type": "MasterDetail",
+        "referenceTo": "Goal__c",
+        "relationshipName": "Updates"
+      },
+      "Author": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Goal_Updates"
+      },
+      "Recorded_At": {
+        "type": "DateTime"
+      },
+      "Progress": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": null
+      },
+      "Update_Text": {
+        "type": "LongTextArea",
+        "length": 32768,
+        "visibleLines": 4
+      },
+      "Event_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      }
+    },
+    "Audit_Event__c": {
+      "Resource_Type": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Resource_Key": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Actor_Key": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Action": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Previous_State": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "New_State": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Reason_Code": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Policy_Version": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Correlation_Key": {
+        "type": "Text",
+        "length": 120,
+        "unique": false
+      }
+    },
+    "Delivery_Intent__c": {
+      "Resource_Type": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Resource_Key": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Recipient_Contact": {
+        "type": "Lookup",
+        "referenceTo": "Contact",
+        "relationshipName": "AO_Delivery_Intents"
+      },
+      "Purpose": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      },
+      "Channel": {
+        "type": "Picklist",
+        "values": [
+          "Email",
+          "InApp"
+        ],
+        "default": null
+      },
+      "Dedupe_Key": {
+        "type": "Text",
+        "length": 255,
+        "unique": true
+      },
+      "Status": {
+        "type": "Picklist",
+        "values": [
+          "Pending",
+          "Claimed",
+          "Sent",
+          "RetryDue",
+          "Failed",
+          "Ambiguous",
+          "Cancelled"
+        ],
+        "default": "Pending"
+      },
+      "Attempt_Count": {
+        "type": "Number",
+        "precision": 9,
+        "scale": 0,
+        "defaultValue": "0"
+      },
+      "Next_Attempt_At": {
+        "type": "DateTime"
+      },
+      "Lease_Until": {
+        "type": "DateTime"
+      },
+      "Safe_Error_Code": {
+        "type": "Text",
+        "length": 80,
+        "unique": false
+      }
+    }
+  },
+  "objects": [
+    "Programme__c",
+    "Enrollment__c",
+    "Mentor_Application__c",
+    "Public_Mentor__c",
+    "Match_Request__c",
+    "Assignment__c",
+    "Agreement_Version__c",
+    "Acceptance__c",
+    "Goal__c",
+    "Goal_Update__c",
+    "Audit_Event__c",
+    "Delivery_Intent__c"
+  ],
+  "rules": {
+    "Programme__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Public_Title__c),ISBLANK(TEXT(Delivery_Model__c)),ISBLANK(TEXT(Status__c)))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Nonnegative_Values",
+        "OR(Participant_Limit__c < 0,Default_Mentor_Capacity__c < 0)",
+        "Capacity, counts and limits cannot be negative."
+      ],
+      [
+        "AO_Date_Order",
+        "OR(AND(NOT(ISBLANK(End_Date__c)),NOT(ISBLANK(Start_Date__c)),End_Date__c <= Start_Date__c),AND(NOT(ISBLANK(Enrollment_End__c)),NOT(ISBLANK(Enrollment_Start__c)),Enrollment_End__c < Enrollment_Start__c))",
+        "Programme end must follow start; enrolment end cannot precede start."
+      ],
+      [
+        "AO_Cohort_Dates",
+        "AND(ISPICKVAL(Delivery_Model__c,\"Cohort\"),OR(ISBLANK(Start_Date__c),ISBLANK(End_Date__c)))",
+        "Cohort deliveries require start and end dates."
+      ],
+      [
+        "AO_Immutable_Delivery_Model",
+        "AND(NOT(ISNEW()),ISCHANGED(Delivery_Model__c))",
+        "A delivery model cannot be changed after creation."
+      ]
+    ],
+    "Contact": [
+      [
+        "AO_Nonnegative_Values",
+        "OR(Mentor_Capacity__c < 0)",
+        "Capacity, counts and limits cannot be negative."
+      ],
+      [
+        "AO_Attestation_Consistency",
+        "OR(AND(NOT(ISBLANK(Adult_Attested_On__c)),ISBLANK(Adult_Attestation_Version__c)),AND(ISBLANK(Adult_Attested_On__c),NOT(ISBLANK(Adult_Attestation_Version__c))),Adult_Attested_On__c > TODAY())",
+        "Adult attestation needs a date and version; its date cannot be in the future."
+      ],
+      [
+        "AO_Approved_Mentor_Profile",
+        "AND(ISPICKVAL(Mentor_Status__c,\"Approved\"),OR(NOT(Is_Mentor__c),ISBLANK(Mentor_Capacity__c),ISBLANK(Adult_Attested_On__c)))",
+        "An approved mentor needs mentor capability, a capacity and adult attestation."
+      ]
+    ],
+    "Enrollment__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Person__c),ISBLANK(Programme__c),ISBLANK(TEXT(Role__c)),ISBLANK(TEXT(Status__c)),ISBLANK(Scope_Key__c),ISBLANK(Record_Version__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Person__c),ISCHANGED(Programme__c),ISCHANGED(Role__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_Nonnegative_Values",
+        "OR(Programme_Mentor_Cap__c < 0)",
+        "Capacity, counts and limits cannot be negative."
+      ],
+      [
+        "AO_Scope_Key",
+        "Scope_Key__c <> CASESAFEID(Person__c) & \"|\" & CASESAFEID(Programme__c) & \"|\" & TEXT(Role__c)",
+        "Enrollment scope key must match its person, programme and role."
+      ],
+      [
+        "AO_Active_Adult",
+        "AND(ISPICKVAL(Status__c,\"Active\"),ISBLANK(Person__r.Adult_Attested_On__c))",
+        "An active enrolment requires adult attestation."
+      ],
+      [
+        "AO_Mentor_Eligibility",
+        "AND(ISPICKVAL(Role__c,\"Mentor\"),OR(ISPICKVAL(Status__c,\"Eligible\"),ISPICKVAL(Status__c,\"Active\")),NOT(ISPICKVAL(Person__r.Mentor_Status__c,\"Approved\")))",
+        "Eligible or active mentor enrolments require an approved mentor."
+      ],
+      [
+        "AO_Mentor_Cap_Only",
+        "AND(ISPICKVAL(Role__c,\"Mentee\"),NOT(ISBLANK(Programme_Mentor_Cap__c)))",
+        "A mentor capacity override belongs only to mentor enrolments."
+      ],
+      [
+        "AO_Positive_Version",
+        "Record_Version__c < 1",
+        "Record version must be at least one."
+      ]
+    ],
+    "Mentor_Application__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Applicant__c),ISBLANK(TEXT(Status__c)),ISBLANK(Submission_Version__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Applicant__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_Decision_Evidence",
+        "AND(OR(ISPICKVAL(Status__c,\"Approved\"),ISPICKVAL(Status__c,\"Rejected\")),OR(ISBLANK(Reviewer__c),ISBLANK(Decided_On__c),AND(ISPICKVAL(Status__c,\"Rejected\"),ISBLANK(Decision_Reason__c))))",
+        "A decision requires reviewer/date; rejection also requires a reason."
+      ],
+      [
+        "AO_Submission_Date",
+        "AND(NOT(ISPICKVAL(Status__c,\"Draft\")),NOT(ISPICKVAL(Status__c,\"Withdrawn\")),ISBLANK(Submitted_On__c))",
+        "A submitted application requires its submission timestamp."
+      ],
+      [
+        "AO_Positive_Version",
+        "Submission_Version__c < 1",
+        "Submission version must be at least one."
+      ]
+    ],
+    "Public_Mentor__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Source_Contact__c),ISBLANK(TEXT(Publication_Status__c)),ISBLANK(Publication_Key__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Source_Contact__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_Publication_Key",
+        "Publication_Key__c <> CASESAFEID(Source_Contact__c)",
+        "Publication key must match the private source Contact."
+      ],
+      [
+        "AO_Publication_Guards",
+        "AND(ISPICKVAL(Publication_Status__c,\"Published\"),OR(NOT(ISPICKVAL(Source_Contact__r.Mentor_Status__c,\"Approved\")),ISBLANK(Public_Name__c),ISBLANK(Public_Slug__c),ISBLANK(Consent_Version__c),ISBLANK(Valid_Until__c),Valid_Until__c <= NOW()))",
+        "Publication requires approved mentor, public name/slug, consent version and future expiry."
+      ],
+      [
+        "AO_Slug_Format",
+        "AND(NOT(ISBLANK(Public_Slug__c)),NOT(REGEX(Public_Slug__c,\"[a-z0-9]+(-[a-z0-9]+)*\")))",
+        "Use a lowercase hyphen-separated public slug."
+      ]
+    ],
+    "Match_Request__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Requester__c),ISBLANK(Programme__c),ISBLANK(TEXT(Status__c)),ISBLANK(Command_Key__c),ISBLANK(Record_Version__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Requester__c),ISCHANGED(Programme__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_No_Self_Request",
+        "AND(NOT(ISBLANK(Preferred_Mentor__c)),Requester__c = Preferred_Mentor__c)",
+        "A participant cannot request themselves as mentor."
+      ],
+      [
+        "AO_Open_Request_Key",
+        "IF(OR(ISPICKVAL(Status__c,\"Submitted\"),ISPICKVAL(Status__c,\"Reviewing\"),ISPICKVAL(Status__c,\"Proposed\")),Open_Request_Key__c <> CASESAFEID(Requester__c) & \"|\" & CASESAFEID(Programme__c),NOT(ISBLANK(Open_Request_Key__c)))",
+        "Open requests require a canonical active key; terminal requests must clear it."
+      ],
+      [
+        "AO_Positive_Version",
+        "Record_Version__c < 1",
+        "Record version must be at least one."
+      ]
+    ],
+    "Assignment__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Mentor__c),ISBLANK(Mentee__c),ISBLANK(Programme__c),ISBLANK(TEXT(Status__c)),ISBLANK(Command_Key__c),ISBLANK(Record_Version__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Mentor__c),ISCHANGED(Mentee__c),ISCHANGED(Programme__c),ISCHANGED(Request__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_No_Self_Assignment",
+        "Mentor__c = Mentee__c",
+        "Mentor and mentee must be different people."
+      ],
+      [
+        "AO_Open_Pair_Key",
+        "IF(NOT(OR(ISPICKVAL(Status__c,\"Completed\"),ISPICKVAL(Status__c,\"Declined\"),ISPICKVAL(Status__c,\"Cancelled\"),ISPICKVAL(Status__c,\"Expired\"))),Open_Pair_Key__c <> CASESAFEID(Programme__c) & \"|\" & CASESAFEID(Mentor__c) & \"|\" & CASESAFEID(Mentee__c),NOT(ISBLANK(Open_Pair_Key__c)))",
+        "Live assignments require their canonical pair key; closed assignments must clear it."
+      ],
+      [
+        "AO_Reservation_Expiry",
+        "AND(OR(ISPICKVAL(Status__c,\"Reserved\"),ISPICKVAL(Status__c,\"AwaitingAcceptance\"),ISPICKVAL(Status__c,\"AwaitingApproval\")),OR(ISBLANK(Reserved_Until__c),Reserved_Until__c <= NOW()))",
+        "A proposal requires a future reservation expiry."
+      ],
+      [
+        "AO_Activation_Evidence",
+        "AND(OR(ISPICKVAL(Status__c,\"Active\"),ISPICKVAL(Status__c,\"Paused\")),OR(ISBLANK(Mentor_Accepted_On__c),ISBLANK(Mentee_Accepted_On__c),ISBLANK(Started_On__c),AND(Programme__r.Coordinator_Approval_Required__c,ISBLANK(Coordinator_Approved_On__c)),NOT(ISPICKVAL(Mentor__r.Mentor_Status__c,\"Approved\")),ISBLANK(Mentee__r.Adult_Attested_On__c)))",
+        "Activation requires accepted parties, start, approved mentor, adult mentee and configured coordinator approval."
+      ],
+      [
+        "AO_Request_Scope",
+        "AND(NOT(ISBLANK(Request__c)),OR(Request__r.Programme__c <> Programme__c,Request__r.Requester__c <> Mentee__c))",
+        "The originating request must belong to this programme and mentee."
+      ],
+      [
+        "AO_Closure_Date",
+        "AND(NOT(NOT(OR(ISPICKVAL(Status__c,\"Completed\"),ISPICKVAL(Status__c,\"Declined\"),ISPICKVAL(Status__c,\"Cancelled\"),ISPICKVAL(Status__c,\"Expired\")))),ISBLANK(Closed_On__c))",
+        "Closed assignments require a closure timestamp."
+      ],
+      [
+        "AO_Positive_Version",
+        "Record_Version__c < 1",
+        "Record version must be at least one."
+      ]
+    ],
+    "Agreement_Version__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(TEXT(Purpose__c)),ISBLANK(Version__c),ISBLANK(TEXT(Status__c)))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Published_Evidence",
+        "AND(NOT(ISPICKVAL(Status__c,\"Draft\")),OR(ISBLANK(Content_Hash__c),ISBLANK(Effective_From__c)))",
+        "A published or retired agreement requires content hash and effective date."
+      ]
+    ],
+    "Acceptance__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Person__c),ISBLANK(Version__c),ISBLANK(TEXT(Action__c)),ISBLANK(Accepted_At__c),ISBLANK(Content_Hash__c),ISBLANK(Event_Key__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Exactly_One_Scope",
+        "IF(ISBLANK(Assignment__c),0,1)+IF(ISBLANK(Enrollment__c),0,1)+IF(ISBLANK(Subject_Contact__c),0,1) <> 1",
+        "Acceptance requires exactly one assignment, enrollment or subject scope."
+      ],
+      [
+        "AO_Acceptance_Party",
+        "OR(AND(NOT(ISBLANK(Assignment__c)),Person__c <> Assignment__r.Mentor__c,Person__c <> Assignment__r.Mentee__c),AND(NOT(ISBLANK(Enrollment__c)),Person__c <> Enrollment__r.Person__c),AND(NOT(ISBLANK(Subject_Contact__c)),Person__c <> Subject_Contact__c))",
+        "The acceptor must be a party to the selected scope."
+      ],
+      [
+        "AO_Version_Evidence",
+        "OR(Content_Hash__c <> Version__r.Content_Hash__c,Accepted_At__c > NOW(),AND(ISPICKVAL(Action__c,\"Accept\"),OR(NOT(ISPICKVAL(Version__r.Status__c,\"Published\")),Version__r.Effective_From__c > TODAY())))",
+        "Acceptance must reference matching, currently published effective evidence; timestamps cannot be future."
+      ],
+      [
+        "AO_Append_Only",
+        "NOT(ISNEW())",
+        "This evidence is append-only; record a new event/correction."
+      ]
+    ],
+    "Goal__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Assignment__c),ISBLANK(Mentee__c),ISBLANK(TEXT(Status__c)),ISBLANK(TEXT(Visibility__c)),ISBLANK(Title__c),ISBLANK(Record_Version__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Assignment__c),ISCHANGED(Mentee__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_Goal_Mentee",
+        "Mentee__c <> Assignment__r.Mentee__c",
+        "Goal subject must match the assignment mentee."
+      ],
+      [
+        "AO_Progress_Range",
+        "OR(Progress__c < 0,Progress__c > 100)",
+        "Progress must be between 0 and 100."
+      ],
+      [
+        "AO_Achieved_Progress",
+        "AND(ISPICKVAL(Status__c,\"Achieved\"),Progress__c <> 100)",
+        "An achieved goal must have 100 percent progress."
+      ],
+      [
+        "AO_Positive_Version",
+        "Record_Version__c < 1",
+        "Record version must be at least one."
+      ]
+    ],
+    "Goal_Update__c": [
+      [
+        "AO_Progress_Range",
+        "OR(Progress__c < 0,Progress__c > 100)",
+        "Progress must be between 0 and 100."
+      ],
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Author__c),ISBLANK(Recorded_At__c),ISBLANK(Progress__c),ISBLANK(Event_Key__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Update_Author",
+        "AND(Author__c <> Goal__r.Mentee__c,OR(Author__c <> Goal__r.Assignment__r.Mentor__c,ISPICKVAL(Goal__r.Visibility__c,\"Self\")))",
+        "Only the subject, or mentor for a shared goal, can author an update."
+      ],
+      [
+        "AO_Append_Only",
+        "NOT(ISNEW())",
+        "This evidence is append-only; record a new event/correction."
+      ]
+    ],
+    "Audit_Event__c": [
+      [
+        "AO_Append_Only",
+        "NOT(ISNEW())",
+        "This evidence is append-only; record a new event/correction."
+      ],
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Resource_Type__c),ISBLANK(Resource_Key__c),ISBLANK(Actor_Key__c),ISBLANK(Action__c),ISBLANK(Correlation_Key__c))",
+        "Complete the required fields for this record."
+      ]
+    ],
+    "Delivery_Intent__c": [
+      [
+        "AO_Required_Fields",
+        "OR(ISBLANK(Resource_Type__c),ISBLANK(Resource_Key__c),ISBLANK(Recipient_Contact__c),ISBLANK(Purpose__c),ISBLANK(TEXT(Channel__c)),ISBLANK(Dedupe_Key__c),ISBLANK(TEXT(Status__c)),ISBLANK(Attempt_Count__c))",
+        "Complete the required fields for this record."
+      ],
+      [
+        "AO_Nonnegative_Values",
+        "OR(Attempt_Count__c < 0)",
+        "Capacity, counts and limits cannot be negative."
+      ],
+      [
+        "AO_Immutable_Relationships",
+        "AND(NOT(ISNEW()),OR(ISCHANGED(Recipient_Contact__c),ISCHANGED(Resource_Type__c),ISCHANGED(Resource_Key__c),ISCHANGED(Purpose__c),ISCHANGED(Channel__c),ISCHANGED(Dedupe_Key__c)))",
+        "Identity and scope relationships cannot be changed; create a new scoped record."
+      ],
+      [
+        "AO_Lease_Required",
+        "AND(ISPICKVAL(Status__c,\"Claimed\"),ISBLANK(Lease_Until__c))",
+        "Claimed work requires a lease expiry."
+      ],
+      [
+        "AO_Retry_Date",
+        "AND(ISPICKVAL(Status__c,\"RetryDue\"),ISBLANK(Next_Attempt_At__c))",
+        "Retry work requires a next-attempt timestamp."
+      ]
+    ]
+  },
+  "permissions": {
+    "AO_Programme_Coordinator": {
+      "Contact.Professional_Title__c": false,
+      "Contact.Biography__c": false,
+      "Contact.Career_Stage__c": false,
+      "Contact.Primary_Language__c": false,
+      "Contact.Expertise_Summary__c": false,
+      "Contact.Mentorship_Objectives__c": false,
+      "Contact.Timezone__c": false,
+      "Contact.Is_Mentor__c": false,
+      "Contact.Is_Mentee__c": false,
+      "Contact.Mentor_Status__c": false,
+      "Contact.Mentor_Capacity__c": false,
+      "Contact.Adult_Attested_On__c": false,
+      "Contact.Adult_Attestation_Version__c": false,
+      "Programme__c.Public_Title__c": true,
+      "Programme__c.Public_Summary__c": true,
+      "Programme__c.Delivery_Model__c": true,
+      "Programme__c.Status__c": true,
+      "Programme__c.Start_Date__c": true,
+      "Programme__c.End_Date__c": true,
+      "Programme__c.Enrollment_Start__c": true,
+      "Programme__c.Enrollment_End__c": true,
+      "Programme__c.Coordinator_Approval_Required__c": true,
+      "Programme__c.Participant_Limit__c": true,
+      "Programme__c.Default_Mentor_Capacity__c": true,
+      "Enrollment__c.Person__c": false,
+      "Enrollment__c.Programme__c": true,
+      "Enrollment__c.Role__c": true,
+      "Enrollment__c.Status__c": true,
+      "Enrollment__c.Eligibility_Reason_Code__c": true,
+      "Enrollment__c.Programme_Mentor_Cap__c": true,
+      "Enrollment__c.Scope_Key__c": true,
+      "Enrollment__c.Record_Version__c": true,
+      "Mentor_Application__c.Applicant__c": false,
+      "Mentor_Application__c.Status__c": true,
+      "Mentor_Application__c.Submission_Version__c": true,
+      "Mentor_Application__c.Reviewer__c": false,
+      "Mentor_Application__c.Decision_Reason__c": true,
+      "Mentor_Application__c.Submitted_On__c": true,
+      "Mentor_Application__c.Decided_On__c": true,
+      "Mentor_Application__c.Evidence_Summary__c": true,
+      "Public_Mentor__c.Public_Name__c": true,
+      "Public_Mentor__c.Public_Title__c": true,
+      "Public_Mentor__c.Public_Biography__c": true,
+      "Public_Mentor__c.Expertise_Summary__c": true,
+      "Public_Mentor__c.Primary_Language__c": true,
+      "Public_Mentor__c.Public_Slug__c": true,
+      "Public_Mentor__c.Publication_Status__c": true,
+      "Public_Mentor__c.Valid_Until__c": true,
+      "Public_Mentor__c.Source_Contact__c": false,
+      "Public_Mentor__c.Consent_Version__c": true,
+      "Public_Mentor__c.Publication_Key__c": true,
+      "Match_Request__c.Requester__c": false,
+      "Match_Request__c.Preferred_Mentor__c": false,
+      "Match_Request__c.Programme__c": true,
+      "Match_Request__c.Status__c": true,
+      "Match_Request__c.Open_Request_Key__c": true,
+      "Match_Request__c.Command_Key__c": true,
+      "Match_Request__c.Record_Version__c": true,
+      "Match_Request__c.Objectives__c": true,
+      "Assignment__c.Mentor__c": false,
+      "Assignment__c.Mentee__c": false,
+      "Assignment__c.Programme__c": true,
+      "Assignment__c.Request__c": true,
+      "Assignment__c.Status__c": true,
+      "Assignment__c.Reserved_Until__c": true,
+      "Assignment__c.Mentor_Accepted_On__c": true,
+      "Assignment__c.Mentee_Accepted_On__c": true,
+      "Assignment__c.Coordinator_Approved_On__c": true,
+      "Assignment__c.Started_On__c": true,
+      "Assignment__c.Closed_On__c": true,
+      "Assignment__c.Open_Pair_Key__c": true,
+      "Assignment__c.Command_Key__c": true,
+      "Assignment__c.Record_Version__c": true,
+      "Agreement_Version__c.Purpose__c": true,
+      "Agreement_Version__c.Version__c": true,
+      "Agreement_Version__c.Body__c": true,
+      "Agreement_Version__c.Content_Hash__c": true,
+      "Agreement_Version__c.Status__c": true,
+      "Agreement_Version__c.Effective_From__c": true,
+      "Acceptance__c.Person__c": false,
+      "Acceptance__c.Version__c": false,
+      "Acceptance__c.Assignment__c": false,
+      "Acceptance__c.Enrollment__c": false,
+      "Acceptance__c.Subject_Contact__c": false,
+      "Acceptance__c.Action__c": false,
+      "Acceptance__c.Accepted_At__c": false,
+      "Acceptance__c.Content_Hash__c": false,
+      "Acceptance__c.Event_Key__c": false,
+      "Goal__c.Assignment__c": false,
+      "Goal__c.Mentee__c": false,
+      "Goal__c.Status__c": false,
+      "Goal__c.Visibility__c": false,
+      "Goal__c.Progress__c": false,
+      "Goal__c.Record_Version__c": false,
+      "Goal__c.Title__c": false,
+      "Goal__c.Description__c": false,
+      "Goal__c.Target_Date__c": false,
+      "Goal_Update__c.Author__c": false,
+      "Goal_Update__c.Recorded_At__c": false,
+      "Goal_Update__c.Progress__c": false,
+      "Goal_Update__c.Update_Text__c": false,
+      "Goal_Update__c.Event_Key__c": false,
+      "Audit_Event__c.Resource_Type__c": false,
+      "Audit_Event__c.Resource_Key__c": false,
+      "Audit_Event__c.Actor_Key__c": false,
+      "Audit_Event__c.Action__c": false,
+      "Audit_Event__c.Previous_State__c": false,
+      "Audit_Event__c.New_State__c": false,
+      "Audit_Event__c.Reason_Code__c": false,
+      "Audit_Event__c.Policy_Version__c": false,
+      "Audit_Event__c.Correlation_Key__c": false,
+      "Delivery_Intent__c.Resource_Type__c": false,
+      "Delivery_Intent__c.Resource_Key__c": false,
+      "Delivery_Intent__c.Recipient_Contact__c": false,
+      "Delivery_Intent__c.Purpose__c": false,
+      "Delivery_Intent__c.Channel__c": false,
+      "Delivery_Intent__c.Dedupe_Key__c": false,
+      "Delivery_Intent__c.Status__c": false,
+      "Delivery_Intent__c.Attempt_Count__c": false,
+      "Delivery_Intent__c.Next_Attempt_At__c": false,
+      "Delivery_Intent__c.Lease_Until__c": false,
+      "Delivery_Intent__c.Safe_Error_Code__c": false
+    },
+    "AO_Programme_Leadership": {
+      "Contact.Professional_Title__c": false,
+      "Contact.Biography__c": false,
+      "Contact.Career_Stage__c": false,
+      "Contact.Primary_Language__c": false,
+      "Contact.Expertise_Summary__c": false,
+      "Contact.Mentorship_Objectives__c": false,
+      "Contact.Timezone__c": false,
+      "Contact.Is_Mentor__c": false,
+      "Contact.Is_Mentee__c": false,
+      "Contact.Mentor_Status__c": false,
+      "Contact.Mentor_Capacity__c": false,
+      "Contact.Adult_Attested_On__c": false,
+      "Contact.Adult_Attestation_Version__c": false,
+      "Programme__c.Public_Title__c": true,
+      "Programme__c.Public_Summary__c": false,
+      "Programme__c.Delivery_Model__c": true,
+      "Programme__c.Status__c": true,
+      "Programme__c.Start_Date__c": true,
+      "Programme__c.End_Date__c": true,
+      "Programme__c.Enrollment_Start__c": false,
+      "Programme__c.Enrollment_End__c": false,
+      "Programme__c.Coordinator_Approval_Required__c": false,
+      "Programme__c.Participant_Limit__c": true,
+      "Programme__c.Default_Mentor_Capacity__c": false,
+      "Enrollment__c.Person__c": false,
+      "Enrollment__c.Programme__c": true,
+      "Enrollment__c.Role__c": true,
+      "Enrollment__c.Status__c": true,
+      "Enrollment__c.Eligibility_Reason_Code__c": false,
+      "Enrollment__c.Programme_Mentor_Cap__c": false,
+      "Enrollment__c.Scope_Key__c": false,
+      "Enrollment__c.Record_Version__c": false,
+      "Mentor_Application__c.Applicant__c": false,
+      "Mentor_Application__c.Status__c": false,
+      "Mentor_Application__c.Submission_Version__c": false,
+      "Mentor_Application__c.Reviewer__c": false,
+      "Mentor_Application__c.Decision_Reason__c": false,
+      "Mentor_Application__c.Submitted_On__c": false,
+      "Mentor_Application__c.Decided_On__c": false,
+      "Mentor_Application__c.Evidence_Summary__c": false,
+      "Public_Mentor__c.Public_Name__c": false,
+      "Public_Mentor__c.Public_Title__c": false,
+      "Public_Mentor__c.Public_Biography__c": false,
+      "Public_Mentor__c.Expertise_Summary__c": false,
+      "Public_Mentor__c.Primary_Language__c": false,
+      "Public_Mentor__c.Public_Slug__c": false,
+      "Public_Mentor__c.Publication_Status__c": false,
+      "Public_Mentor__c.Valid_Until__c": false,
+      "Public_Mentor__c.Source_Contact__c": false,
+      "Public_Mentor__c.Consent_Version__c": false,
+      "Public_Mentor__c.Publication_Key__c": false,
+      "Match_Request__c.Requester__c": false,
+      "Match_Request__c.Preferred_Mentor__c": false,
+      "Match_Request__c.Programme__c": false,
+      "Match_Request__c.Status__c": false,
+      "Match_Request__c.Open_Request_Key__c": false,
+      "Match_Request__c.Command_Key__c": false,
+      "Match_Request__c.Record_Version__c": false,
+      "Match_Request__c.Objectives__c": false,
+      "Assignment__c.Mentor__c": false,
+      "Assignment__c.Mentee__c": false,
+      "Assignment__c.Programme__c": true,
+      "Assignment__c.Request__c": false,
+      "Assignment__c.Status__c": true,
+      "Assignment__c.Reserved_Until__c": false,
+      "Assignment__c.Mentor_Accepted_On__c": false,
+      "Assignment__c.Mentee_Accepted_On__c": false,
+      "Assignment__c.Coordinator_Approved_On__c": false,
+      "Assignment__c.Started_On__c": true,
+      "Assignment__c.Closed_On__c": true,
+      "Assignment__c.Open_Pair_Key__c": false,
+      "Assignment__c.Command_Key__c": false,
+      "Assignment__c.Record_Version__c": false,
+      "Agreement_Version__c.Purpose__c": false,
+      "Agreement_Version__c.Version__c": false,
+      "Agreement_Version__c.Body__c": false,
+      "Agreement_Version__c.Content_Hash__c": false,
+      "Agreement_Version__c.Status__c": false,
+      "Agreement_Version__c.Effective_From__c": false,
+      "Acceptance__c.Person__c": false,
+      "Acceptance__c.Version__c": false,
+      "Acceptance__c.Assignment__c": false,
+      "Acceptance__c.Enrollment__c": false,
+      "Acceptance__c.Subject_Contact__c": false,
+      "Acceptance__c.Action__c": false,
+      "Acceptance__c.Accepted_At__c": false,
+      "Acceptance__c.Content_Hash__c": false,
+      "Acceptance__c.Event_Key__c": false,
+      "Goal__c.Assignment__c": false,
+      "Goal__c.Mentee__c": false,
+      "Goal__c.Status__c": false,
+      "Goal__c.Visibility__c": false,
+      "Goal__c.Progress__c": false,
+      "Goal__c.Record_Version__c": false,
+      "Goal__c.Title__c": false,
+      "Goal__c.Description__c": false,
+      "Goal__c.Target_Date__c": false,
+      "Goal_Update__c.Author__c": false,
+      "Goal_Update__c.Recorded_At__c": false,
+      "Goal_Update__c.Progress__c": false,
+      "Goal_Update__c.Update_Text__c": false,
+      "Goal_Update__c.Event_Key__c": false,
+      "Audit_Event__c.Resource_Type__c": false,
+      "Audit_Event__c.Resource_Key__c": false,
+      "Audit_Event__c.Actor_Key__c": false,
+      "Audit_Event__c.Action__c": false,
+      "Audit_Event__c.Previous_State__c": false,
+      "Audit_Event__c.New_State__c": false,
+      "Audit_Event__c.Reason_Code__c": false,
+      "Audit_Event__c.Policy_Version__c": false,
+      "Audit_Event__c.Correlation_Key__c": false,
+      "Delivery_Intent__c.Resource_Type__c": false,
+      "Delivery_Intent__c.Resource_Key__c": false,
+      "Delivery_Intent__c.Recipient_Contact__c": false,
+      "Delivery_Intent__c.Purpose__c": false,
+      "Delivery_Intent__c.Channel__c": false,
+      "Delivery_Intent__c.Dedupe_Key__c": false,
+      "Delivery_Intent__c.Status__c": false,
+      "Delivery_Intent__c.Attempt_Count__c": false,
+      "Delivery_Intent__c.Next_Attempt_At__c": false,
+      "Delivery_Intent__c.Lease_Until__c": false,
+      "Delivery_Intent__c.Safe_Error_Code__c": false
+    },
+    "AO_Governance_Reviewer": {
+      "Contact.Professional_Title__c": false,
+      "Contact.Biography__c": false,
+      "Contact.Career_Stage__c": false,
+      "Contact.Primary_Language__c": false,
+      "Contact.Expertise_Summary__c": false,
+      "Contact.Mentorship_Objectives__c": false,
+      "Contact.Timezone__c": false,
+      "Contact.Is_Mentor__c": false,
+      "Contact.Is_Mentee__c": false,
+      "Contact.Mentor_Status__c": false,
+      "Contact.Mentor_Capacity__c": false,
+      "Contact.Adult_Attested_On__c": false,
+      "Contact.Adult_Attestation_Version__c": false,
+      "Programme__c.Public_Title__c": false,
+      "Programme__c.Public_Summary__c": false,
+      "Programme__c.Delivery_Model__c": false,
+      "Programme__c.Status__c": false,
+      "Programme__c.Start_Date__c": false,
+      "Programme__c.End_Date__c": false,
+      "Programme__c.Enrollment_Start__c": false,
+      "Programme__c.Enrollment_End__c": false,
+      "Programme__c.Coordinator_Approval_Required__c": false,
+      "Programme__c.Participant_Limit__c": false,
+      "Programme__c.Default_Mentor_Capacity__c": false,
+      "Enrollment__c.Person__c": false,
+      "Enrollment__c.Programme__c": false,
+      "Enrollment__c.Role__c": false,
+      "Enrollment__c.Status__c": false,
+      "Enrollment__c.Eligibility_Reason_Code__c": false,
+      "Enrollment__c.Programme_Mentor_Cap__c": false,
+      "Enrollment__c.Scope_Key__c": false,
+      "Enrollment__c.Record_Version__c": false,
+      "Mentor_Application__c.Applicant__c": false,
+      "Mentor_Application__c.Status__c": false,
+      "Mentor_Application__c.Submission_Version__c": false,
+      "Mentor_Application__c.Reviewer__c": false,
+      "Mentor_Application__c.Decision_Reason__c": false,
+      "Mentor_Application__c.Submitted_On__c": false,
+      "Mentor_Application__c.Decided_On__c": false,
+      "Mentor_Application__c.Evidence_Summary__c": false,
+      "Public_Mentor__c.Public_Name__c": false,
+      "Public_Mentor__c.Public_Title__c": false,
+      "Public_Mentor__c.Public_Biography__c": false,
+      "Public_Mentor__c.Expertise_Summary__c": false,
+      "Public_Mentor__c.Primary_Language__c": false,
+      "Public_Mentor__c.Public_Slug__c": false,
+      "Public_Mentor__c.Publication_Status__c": false,
+      "Public_Mentor__c.Valid_Until__c": false,
+      "Public_Mentor__c.Source_Contact__c": false,
+      "Public_Mentor__c.Consent_Version__c": false,
+      "Public_Mentor__c.Publication_Key__c": false,
+      "Match_Request__c.Requester__c": false,
+      "Match_Request__c.Preferred_Mentor__c": false,
+      "Match_Request__c.Programme__c": false,
+      "Match_Request__c.Status__c": false,
+      "Match_Request__c.Open_Request_Key__c": false,
+      "Match_Request__c.Command_Key__c": false,
+      "Match_Request__c.Record_Version__c": false,
+      "Match_Request__c.Objectives__c": false,
+      "Assignment__c.Mentor__c": false,
+      "Assignment__c.Mentee__c": false,
+      "Assignment__c.Programme__c": false,
+      "Assignment__c.Request__c": false,
+      "Assignment__c.Status__c": false,
+      "Assignment__c.Reserved_Until__c": false,
+      "Assignment__c.Mentor_Accepted_On__c": false,
+      "Assignment__c.Mentee_Accepted_On__c": false,
+      "Assignment__c.Coordinator_Approved_On__c": false,
+      "Assignment__c.Started_On__c": false,
+      "Assignment__c.Closed_On__c": false,
+      "Assignment__c.Open_Pair_Key__c": false,
+      "Assignment__c.Command_Key__c": false,
+      "Assignment__c.Record_Version__c": false,
+      "Agreement_Version__c.Purpose__c": true,
+      "Agreement_Version__c.Version__c": true,
+      "Agreement_Version__c.Body__c": true,
+      "Agreement_Version__c.Content_Hash__c": true,
+      "Agreement_Version__c.Status__c": true,
+      "Agreement_Version__c.Effective_From__c": true,
+      "Acceptance__c.Person__c": false,
+      "Acceptance__c.Version__c": true,
+      "Acceptance__c.Assignment__c": false,
+      "Acceptance__c.Enrollment__c": false,
+      "Acceptance__c.Subject_Contact__c": false,
+      "Acceptance__c.Action__c": true,
+      "Acceptance__c.Accepted_At__c": true,
+      "Acceptance__c.Content_Hash__c": true,
+      "Acceptance__c.Event_Key__c": true,
+      "Goal__c.Assignment__c": false,
+      "Goal__c.Mentee__c": false,
+      "Goal__c.Status__c": false,
+      "Goal__c.Visibility__c": false,
+      "Goal__c.Progress__c": false,
+      "Goal__c.Record_Version__c": false,
+      "Goal__c.Title__c": false,
+      "Goal__c.Description__c": false,
+      "Goal__c.Target_Date__c": false,
+      "Goal_Update__c.Author__c": false,
+      "Goal_Update__c.Recorded_At__c": false,
+      "Goal_Update__c.Progress__c": false,
+      "Goal_Update__c.Update_Text__c": false,
+      "Goal_Update__c.Event_Key__c": false,
+      "Audit_Event__c.Resource_Type__c": true,
+      "Audit_Event__c.Resource_Key__c": true,
+      "Audit_Event__c.Actor_Key__c": true,
+      "Audit_Event__c.Action__c": true,
+      "Audit_Event__c.Previous_State__c": true,
+      "Audit_Event__c.New_State__c": true,
+      "Audit_Event__c.Reason_Code__c": true,
+      "Audit_Event__c.Policy_Version__c": true,
+      "Audit_Event__c.Correlation_Key__c": true,
+      "Delivery_Intent__c.Resource_Type__c": false,
+      "Delivery_Intent__c.Resource_Key__c": false,
+      "Delivery_Intent__c.Recipient_Contact__c": false,
+      "Delivery_Intent__c.Purpose__c": false,
+      "Delivery_Intent__c.Channel__c": false,
+      "Delivery_Intent__c.Dedupe_Key__c": false,
+      "Delivery_Intent__c.Status__c": false,
+      "Delivery_Intent__c.Attempt_Count__c": false,
+      "Delivery_Intent__c.Next_Attempt_At__c": false,
+      "Delivery_Intent__c.Lease_Until__c": false,
+      "Delivery_Intent__c.Safe_Error_Code__c": false
+    },
+    "AO_Operations_Monitor": {
+      "Contact.Professional_Title__c": false,
+      "Contact.Biography__c": false,
+      "Contact.Career_Stage__c": false,
+      "Contact.Primary_Language__c": false,
+      "Contact.Expertise_Summary__c": false,
+      "Contact.Mentorship_Objectives__c": false,
+      "Contact.Timezone__c": false,
+      "Contact.Is_Mentor__c": false,
+      "Contact.Is_Mentee__c": false,
+      "Contact.Mentor_Status__c": false,
+      "Contact.Mentor_Capacity__c": false,
+      "Contact.Adult_Attested_On__c": false,
+      "Contact.Adult_Attestation_Version__c": false,
+      "Programme__c.Public_Title__c": false,
+      "Programme__c.Public_Summary__c": false,
+      "Programme__c.Delivery_Model__c": false,
+      "Programme__c.Status__c": false,
+      "Programme__c.Start_Date__c": false,
+      "Programme__c.End_Date__c": false,
+      "Programme__c.Enrollment_Start__c": false,
+      "Programme__c.Enrollment_End__c": false,
+      "Programme__c.Coordinator_Approval_Required__c": false,
+      "Programme__c.Participant_Limit__c": false,
+      "Programme__c.Default_Mentor_Capacity__c": false,
+      "Enrollment__c.Person__c": false,
+      "Enrollment__c.Programme__c": false,
+      "Enrollment__c.Role__c": false,
+      "Enrollment__c.Status__c": false,
+      "Enrollment__c.Eligibility_Reason_Code__c": false,
+      "Enrollment__c.Programme_Mentor_Cap__c": false,
+      "Enrollment__c.Scope_Key__c": false,
+      "Enrollment__c.Record_Version__c": false,
+      "Mentor_Application__c.Applicant__c": false,
+      "Mentor_Application__c.Status__c": false,
+      "Mentor_Application__c.Submission_Version__c": false,
+      "Mentor_Application__c.Reviewer__c": false,
+      "Mentor_Application__c.Decision_Reason__c": false,
+      "Mentor_Application__c.Submitted_On__c": false,
+      "Mentor_Application__c.Decided_On__c": false,
+      "Mentor_Application__c.Evidence_Summary__c": false,
+      "Public_Mentor__c.Public_Name__c": false,
+      "Public_Mentor__c.Public_Title__c": false,
+      "Public_Mentor__c.Public_Biography__c": false,
+      "Public_Mentor__c.Expertise_Summary__c": false,
+      "Public_Mentor__c.Primary_Language__c": false,
+      "Public_Mentor__c.Public_Slug__c": false,
+      "Public_Mentor__c.Publication_Status__c": false,
+      "Public_Mentor__c.Valid_Until__c": false,
+      "Public_Mentor__c.Source_Contact__c": false,
+      "Public_Mentor__c.Consent_Version__c": false,
+      "Public_Mentor__c.Publication_Key__c": false,
+      "Match_Request__c.Requester__c": false,
+      "Match_Request__c.Preferred_Mentor__c": false,
+      "Match_Request__c.Programme__c": false,
+      "Match_Request__c.Status__c": false,
+      "Match_Request__c.Open_Request_Key__c": false,
+      "Match_Request__c.Command_Key__c": false,
+      "Match_Request__c.Record_Version__c": false,
+      "Match_Request__c.Objectives__c": false,
+      "Assignment__c.Mentor__c": false,
+      "Assignment__c.Mentee__c": false,
+      "Assignment__c.Programme__c": false,
+      "Assignment__c.Request__c": false,
+      "Assignment__c.Status__c": false,
+      "Assignment__c.Reserved_Until__c": false,
+      "Assignment__c.Mentor_Accepted_On__c": false,
+      "Assignment__c.Mentee_Accepted_On__c": false,
+      "Assignment__c.Coordinator_Approved_On__c": false,
+      "Assignment__c.Started_On__c": false,
+      "Assignment__c.Closed_On__c": false,
+      "Assignment__c.Open_Pair_Key__c": false,
+      "Assignment__c.Command_Key__c": false,
+      "Assignment__c.Record_Version__c": false,
+      "Agreement_Version__c.Purpose__c": false,
+      "Agreement_Version__c.Version__c": false,
+      "Agreement_Version__c.Body__c": false,
+      "Agreement_Version__c.Content_Hash__c": false,
+      "Agreement_Version__c.Status__c": false,
+      "Agreement_Version__c.Effective_From__c": false,
+      "Acceptance__c.Person__c": false,
+      "Acceptance__c.Version__c": false,
+      "Acceptance__c.Assignment__c": false,
+      "Acceptance__c.Enrollment__c": false,
+      "Acceptance__c.Subject_Contact__c": false,
+      "Acceptance__c.Action__c": false,
+      "Acceptance__c.Accepted_At__c": false,
+      "Acceptance__c.Content_Hash__c": false,
+      "Acceptance__c.Event_Key__c": false,
+      "Goal__c.Assignment__c": false,
+      "Goal__c.Mentee__c": false,
+      "Goal__c.Status__c": false,
+      "Goal__c.Visibility__c": false,
+      "Goal__c.Progress__c": false,
+      "Goal__c.Record_Version__c": false,
+      "Goal__c.Title__c": false,
+      "Goal__c.Description__c": false,
+      "Goal__c.Target_Date__c": false,
+      "Goal_Update__c.Author__c": false,
+      "Goal_Update__c.Recorded_At__c": false,
+      "Goal_Update__c.Progress__c": false,
+      "Goal_Update__c.Update_Text__c": false,
+      "Goal_Update__c.Event_Key__c": false,
+      "Audit_Event__c.Resource_Type__c": false,
+      "Audit_Event__c.Resource_Key__c": false,
+      "Audit_Event__c.Actor_Key__c": false,
+      "Audit_Event__c.Action__c": false,
+      "Audit_Event__c.Previous_State__c": false,
+      "Audit_Event__c.New_State__c": false,
+      "Audit_Event__c.Reason_Code__c": false,
+      "Audit_Event__c.Policy_Version__c": false,
+      "Audit_Event__c.Correlation_Key__c": false,
+      "Delivery_Intent__c.Resource_Type__c": true,
+      "Delivery_Intent__c.Resource_Key__c": true,
+      "Delivery_Intent__c.Recipient_Contact__c": false,
+      "Delivery_Intent__c.Purpose__c": true,
+      "Delivery_Intent__c.Channel__c": true,
+      "Delivery_Intent__c.Dedupe_Key__c": true,
+      "Delivery_Intent__c.Status__c": true,
+      "Delivery_Intent__c.Attempt_Count__c": true,
+      "Delivery_Intent__c.Next_Attempt_At__c": true,
+      "Delivery_Intent__c.Lease_Until__c": true,
+      "Delivery_Intent__c.Safe_Error_Code__c": true
+    }
+  },
+  "objectRead": {
+    "AO_Programme_Coordinator": [
+      "Agreement_Version__c",
+      "Assignment__c",
+      "Enrollment__c",
+      "Match_Request__c",
+      "Mentor_Application__c",
+      "Programme__c",
+      "Public_Mentor__c"
+    ],
+    "AO_Programme_Leadership": [
+      "Assignment__c",
+      "Enrollment__c",
+      "Programme__c"
+    ],
+    "AO_Governance_Reviewer": [
+      "Acceptance__c",
+      "Agreement_Version__c",
+      "Audit_Event__c"
+    ],
+    "AO_Operations_Monitor": [
+      "Delivery_Intent__c"
+    ]
+  }
+}

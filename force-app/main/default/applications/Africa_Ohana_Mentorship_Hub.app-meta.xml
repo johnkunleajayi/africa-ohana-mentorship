@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#399BA4</headerColor>
+    </brand>
+    <description>Africa Ohana Mentorship Hub for managing programmes, mentors, mentees, mentorship assignments, goals, and operational activities.</description>
+    <formFactors>Large</formFactors>
+    <label>Africa Ohana Mentorship Hub</label>
+    <navType>Standard</navType>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>Programme__c</tabs>
+    <tabs>Enrollment__c</tabs>
+    <tabs>Mentor_Application__c</tabs>
+    <tabs>Public_Mentor__c</tabs>
+    <tabs>Match_Request__c</tabs>
+    <tabs>Assignment__c</tabs>
+    <tabs>Agreement_Version__c</tabs>
+    <tabs>Acceptance__c</tabs>
+    <tabs>Goal__c</tabs>
+    <tabs>Goal_Update__c</tabs>
+    <tabs>Audit_Event__c</tabs>
+    <tabs>Delivery_Intent__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

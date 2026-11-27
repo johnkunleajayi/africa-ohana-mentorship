@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Reservation_Expiry</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISPICKVAL(Status__c,"Reserved"),ISPICKVAL(Status__c,"AwaitingAcceptance"),ISPICKVAL(Status__c,"AwaitingApproval")),OR(ISBLANK(Reserved_Until__c),Reserved_Until__c &lt;= NOW()))</errorConditionFormula>
+    <errorMessage>A proposal requires a future reservation expiry.</errorMessage>
+</ValidationRule>

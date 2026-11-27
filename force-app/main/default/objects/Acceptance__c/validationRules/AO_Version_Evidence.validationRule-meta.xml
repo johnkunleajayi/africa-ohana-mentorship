@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Version_Evidence</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(Content_Hash__c &lt;&gt; Version__r.Content_Hash__c,Accepted_At__c &gt; NOW(),AND(ISPICKVAL(Action__c,"Accept"),OR(NOT(ISPICKVAL(Version__r.Status__c,"Published")),Version__r.Effective_From__c &gt; TODAY())))</errorConditionFormula>
+    <errorMessage>Acceptance must reference matching, currently published effective evidence; timestamps cannot be future.</errorMessage>
+</ValidationRule>

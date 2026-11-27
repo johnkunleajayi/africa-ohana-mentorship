@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Required_Fields</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(ISBLANK(Assignment__c),ISBLANK(Mentee__c),ISBLANK(TEXT(Status__c)),ISBLANK(TEXT(Visibility__c)),ISBLANK(Title__c),ISBLANK(Record_Version__c))</errorConditionFormula>
+    <errorMessage>Complete the required fields for this record.</errorMessage>
+</ValidationRule>

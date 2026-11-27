@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Progress_Range</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(Progress__c &lt; 0,Progress__c &gt; 100)</errorConditionFormula>
+    <errorMessage>Progress must be between 0 and 100.</errorMessage>
+</ValidationRule>

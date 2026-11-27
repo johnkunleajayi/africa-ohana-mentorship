@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Closure_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(NOT(OR(ISPICKVAL(Status__c,"Completed"),ISPICKVAL(Status__c,"Declined"),ISPICKVAL(Status__c,"Cancelled"),ISPICKVAL(Status__c,"Expired")))),ISBLANK(Closed_On__c))</errorConditionFormula>
+    <errorMessage>Closed assignments require a closure timestamp.</errorMessage>
+</ValidationRule>

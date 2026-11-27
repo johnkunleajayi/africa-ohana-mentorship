@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Retry_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Status__c,"RetryDue"),ISBLANK(Next_Attempt_At__c))</errorConditionFormula>
+    <errorMessage>Retry work requires a next-attempt timestamp.</errorMessage>
+</ValidationRule>

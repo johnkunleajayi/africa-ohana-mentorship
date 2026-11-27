@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Open_Request_Key</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(OR(ISPICKVAL(Status__c,"Submitted"),ISPICKVAL(Status__c,"Reviewing"),ISPICKVAL(Status__c,"Proposed")),Open_Request_Key__c &lt;&gt; CASESAFEID(Requester__c) &amp; "|" &amp; CASESAFEID(Programme__c),NOT(ISBLANK(Open_Request_Key__c)))</errorConditionFormula>
+    <errorMessage>Open requests require a canonical active key; terminal requests must clear it.</errorMessage>
+</ValidationRule>

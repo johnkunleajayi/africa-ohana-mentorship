@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "contentType": "image/webp",
+      "id": "35fec579f81187f3",
+      "kind": "image",
+      "name": "AfricaOhana.jpg",
+      "path": "C:\\Users\\JOHN-KUNLE\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{56a7ef6f-534b-4ab0-a5d2-ed1b35d4edde}\\Temp/browser-use/assets/fb8465a9-f01e-4077-aab6-be22f95a46ae/35fec579f81187f3.jpg",
+      "url": "https://images.squarespace-cdn.com/content/v1/6876382ef75a4a61bab5f0f9/1ebd5a95-5b08-4b9c-b000-3d385685cf54/AfricaOhana.jpg?format=1500w"
+    }
+  ],
+  "directoryPath": "C:\\Users\\JOHN-KUNLE\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{56a7ef6f-534b-4ab0-a5d2-ed1b35d4edde}\\Temp/browser-use/assets/fb8465a9-f01e-4077-aab6-be22f95a46ae",
+  "failures": [],
+  "manifestPath": "C:\\Users\\JOHN-KUNLE\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{56a7ef6f-534b-4ab0-a5d2-ed1b35d4edde}\\Temp/browser-use/assets/fb8465a9-f01e-4077-aab6-be22f95a46ae/manifest.json",
+  "summary": {
+    "downloadedCount": 1,
+    "elapsedMs": 255063.7733,
+    "failedCount": 0,
+    "requestedCount": 1
+  }
+}

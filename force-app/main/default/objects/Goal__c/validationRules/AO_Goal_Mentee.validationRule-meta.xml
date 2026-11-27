@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Goal_Mentee</fullName>
+    <active>true</active>
+    <errorConditionFormula>Mentee__c &lt;&gt; Assignment__r.Mentee__c</errorConditionFormula>
+    <errorMessage>Goal subject must match the assignment mentee.</errorMessage>
+</ValidationRule>

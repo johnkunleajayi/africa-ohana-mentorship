@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_No_Self_Assignment</fullName>
+    <active>true</active>
+    <errorConditionFormula>Mentor__c = Mentee__c</errorConditionFormula>
+    <errorMessage>Mentor and mentee must be different people.</errorMessage>
+</ValidationRule>

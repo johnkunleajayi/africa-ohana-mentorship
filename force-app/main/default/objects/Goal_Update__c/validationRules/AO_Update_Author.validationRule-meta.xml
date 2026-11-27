@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Update_Author</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(Author__c &lt;&gt; Goal__r.Mentee__c,OR(Author__c &lt;&gt; Goal__r.Assignment__r.Mentor__c,ISPICKVAL(Goal__r.Visibility__c,"Self")))</errorConditionFormula>
+    <errorMessage>Only the subject, or mentor for a shared goal, can author an update.</errorMessage>
+</ValidationRule>

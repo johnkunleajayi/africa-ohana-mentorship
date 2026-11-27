@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Scope_Key</fullName>
+    <active>true</active>
+    <errorConditionFormula>Scope_Key__c &lt;&gt; CASESAFEID(Person__c) &amp; "|" &amp; CASESAFEID(Programme__c) &amp; "|" &amp; TEXT(Role__c)</errorConditionFormula>
+    <errorMessage>Enrollment scope key must match its person, programme and role.</errorMessage>
+</ValidationRule>

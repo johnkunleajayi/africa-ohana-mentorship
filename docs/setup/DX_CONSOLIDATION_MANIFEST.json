@@ -1,0 +1,65 @@
+{
+  "verifiedBeforeRemoval": true,
+  "files": [
+    {
+      "source": ".forceignore",
+      "destination": ".forceignore",
+      "sha256": "b4dbcfd69c75bec6787c695ddd1fc9b73b615c7b756bd60e27d2b1b3263569a9"
+    },
+    {
+      "source": ".gitignore",
+      "destination": ".gitignore",
+      "sha256": "48dedbffde29a469aee9c7cee891294f30b33bdb067a25481054c9af90eb7226"
+    },
+    {
+      "source": ".husky/pre-commit",
+      "destination": ".husky/pre-commit",
+      "sha256": "1b42d27781e331ac4210dff4a12bdaf9d0bff344797ef4df4edce5226a58521b"
+    },
+    {
+      "source": ".prettierignore",
+      "destination": ".prettierignore",
+      "sha256": "f47c2af190a8678161995e06ada52ea6e449232521a98110f9a9d19acc84475e"
+    },
+    {
+      "source": ".prettierrc",
+      "destination": ".prettierrc",
+      "sha256": "f1265c74d8357b096944228732954050fc7e366986e4ce70531d13c3c1fbb876"
+    },
+    {
+      "source": ".vscode/extensions.json",
+      "destination": ".vscode/extensions.json",
+      "sha256": "031f63b6f684e0a99a3b9de9fb6c7210e85995ac5b9535d642cfa227a9c91a66"
+    },
+    {
+      "source": ".vscode/launch.json",
+      "destination": ".vscode/launch.json",
+      "sha256": "08deb7b0fb527deb722cf359149bea6dd41607e9fa8e2da4f0e5e936b23c4afe"
+    },
+    {
+      "source": ".vscode/settings.json",
+      "destination": ".vscode/settings.json",
+      "sha256": "38134b839dbf04a5a4191a85195cdd3dd913a2480b22d5a8ee75156c88383b17"
+    },
+    {
+      "source": "eslint.config.js",
+      "destination": "eslint.config.js",
+      "sha256": "cf28569360cabbc230ae5c6795e5703f8a0774a6a78f9b943bf73ba08586cc13"
+    },
+    {
+      "source": "jest.config.js",
+      "destination": "jest.config.js",
+      "sha256": "efde0c82326eff2fdc786dfb0878321e23677f9ca393cbac3ef0a1e470cd4eb7"
+    },
+    {
+      "source": "package.json",
+      "destination": "package.json",
+      "sha256": "b6d1ea400a6e361c5a69e43b5e5a5c768c63dbd82f9c4b584a58132807db498c"
+    },
+    {
+      "source": "README.md",
+      "destination": "docs/setup/GENERATED_DX_README.md",
+      "sha256": "4b4a5dcf4678cdf0a7bffc1216ada787f3e37a97d8b75f3506a95149672c70d5"
+    }
+  ]
+}

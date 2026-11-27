@@ -1,0 +1,13 @@
+{
+  "customObjects": 12,
+  "customFields": 123,
+  "validationRules": 64,
+  "permissionSets": 4,
+  "explicitFlsEntries": 488,
+  "flsExceptions": {
+    "Goal_Update__c.Goal__c": "Required master-detail field; access inherited from Goal; independent FLS unsupported."
+  },
+  "specificationInventory": "exact match",
+  "portableSource": true,
+  "externalPermissionSetsOrAssignments": 0
+}

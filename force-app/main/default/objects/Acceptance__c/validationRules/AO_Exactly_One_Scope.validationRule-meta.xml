@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Exactly_One_Scope</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(ISBLANK(Assignment__c),0,1)+IF(ISBLANK(Enrollment__c),0,1)+IF(ISBLANK(Subject_Contact__c),0,1) &lt;&gt; 1</errorConditionFormula>
+    <errorMessage>Acceptance requires exactly one assignment, enrollment or subject scope.</errorMessage>
+</ValidationRule>

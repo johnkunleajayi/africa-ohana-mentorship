@@ -1,0 +1,225 @@
+{
+  "contrastMethod": "WCAG sRGB relative luminance, opaque pairs only",
+  "contrasts": [
+    {
+      "theme": "observed",
+      "pair": "white on base teal",
+      "ratio": 3.282
+    },
+    {
+      "theme": "observed",
+      "pair": "white on navy",
+      "ratio": 11.361
+    },
+    {
+      "theme": "light",
+      "pair": "text on surface",
+      "foreground": "#172833",
+      "background": "#FFFFFF",
+      "ratio": 15.132,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "textSecondary on surface",
+      "foreground": "#475C68",
+      "background": "#FFFFFF",
+      "ratio": 7.003,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "link on surface",
+      "foreground": "#21656B",
+      "background": "#FFFFFF",
+      "ratio": 6.691,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "onAction on action",
+      "foreground": "#FFFFFF",
+      "background": "#14367C",
+      "ratio": 11.361,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "onSecondary on secondary",
+      "foreground": "#14367C",
+      "background": "#FFFFFF",
+      "ratio": 11.361,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "onSelected on selected",
+      "foreground": "#14367C",
+      "background": "#E6F2F3",
+      "ratio": 9.932,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "success on successSurface",
+      "foreground": "#1D623C",
+      "background": "#EAF6EF",
+      "ratio": 6.607,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "warning on warningSurface",
+      "foreground": "#744306",
+      "background": "#FFF4DF",
+      "ratio": 7.558,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "danger on dangerSurface",
+      "foreground": "#A12636",
+      "background": "#FCECEF",
+      "ratio": 6.46,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "pair": "information on informationSurface",
+      "foreground": "#14367C",
+      "background": "#EAF0FD",
+      "ratio": 9.944,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "text on surface",
+      "foreground": "#F4F7F8",
+      "background": "#172833",
+      "ratio": 14.056,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "textSecondary on surface",
+      "foreground": "#BDCCD3",
+      "background": "#172833",
+      "ratio": 9.181,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "link on surface",
+      "foreground": "#83D5DC",
+      "background": "#172833",
+      "ratio": 9.019,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "onAction on action",
+      "foreground": "#101C25",
+      "background": "#9CC2FF",
+      "ratio": 9.527,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "onSecondary on secondary",
+      "foreground": "#F4F7F8",
+      "background": "#172833",
+      "ratio": 14.056,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "onSelected on selected",
+      "foreground": "#F4F7F8",
+      "background": "#203F50",
+      "ratio": 10.33,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "success on successSurface",
+      "foreground": "#9BE2B5",
+      "background": "#163B29",
+      "ratio": 8.24,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "warning on warningSurface",
+      "foreground": "#F3D08F",
+      "background": "#44351B",
+      "ratio": 8.036,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "danger on dangerSurface",
+      "foreground": "#FFB3BD",
+      "background": "#482430",
+      "ratio": 7.917,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "pair": "information on informationSurface",
+      "foreground": "#9CC2FF",
+      "background": "#1B3151",
+      "ratio": 7.213,
+      "normalTextAA": true
+    }
+  ],
+  "assets": {
+    "africa-ohana-official-header.webp": {
+      "decodedFormat": "WEBP",
+      "dimensions": [
+        330,
+        346
+      ],
+      "sha256": "7d3a4cba858035c36a1a88b94241d321b1e44d39325bb82fd55df045821256dc"
+    },
+    "desktop-1440-header.jpg": {
+      "decodedFormat": "JPEG",
+      "dimensions": [
+        1425,
+        990
+      ],
+      "sha256": "3aef19be83db03adc4d87d1e6071c5bc119a8be1a9a9a68ae36b044aacd732c9"
+    },
+    "desktop-1440-footer.jpg": {
+      "decodedFormat": "JPEG",
+      "dimensions": [
+        1425,
+        990
+      ],
+      "sha256": "e5a3ca3e08e25e70634484b24cb3394e8cf9e2b817fb0cbc632147fb02a3e3d6"
+    },
+    "tablet-768-header.jpg": {
+      "decodedFormat": "JPEG",
+      "dimensions": [
+        753,
+        1004
+      ],
+      "sha256": "52b4e8efa86aa7b1e1bf916964d173f264663051228617bb850b9865d5886817"
+    },
+    "mobile-390-header.jpg": {
+      "decodedFormat": "JPEG",
+      "dimensions": [
+        375,
+        812
+      ],
+      "sha256": "c9763c156ccf1151dd11d200daa24c8ee2b5be78bede8582186b348b480f3800"
+    },
+    "mobile-390-navigation.jpg": {
+      "decodedFormat": "JPEG",
+      "dimensions": [
+        390,
+        844
+      ],
+      "sha256": "a3f1f408e9720fd48685fa1e0c47a95e9dab856eb902f0fabb5d55ff15cdd5c5"
+    }
+  }
+}

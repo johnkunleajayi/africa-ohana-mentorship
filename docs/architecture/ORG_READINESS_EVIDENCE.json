@@ -1,0 +1,648 @@
+{
+  "checkedOn": "2026-11-27",
+  "targetAlias": "AfricaOhanaDev",
+  "orgId": "00Dg800000TzXnyEAF",
+  "organizationType": "Developer Edition",
+  "isSandbox": false,
+  "apiVersion": "68.0",
+  "cliVersion": "2.103.7",
+  "nodeVersion": "24.18.0",
+  "scope": "Read-only snapshot. Org ID is evidence only; never embed it in deployable application configuration.",
+  "settings": {
+    "CommunitiesSettings": {
+      "enableNetworksEnabled": false,
+      "enableOotbProfExtUserOpsEnable": false
+    },
+    "SharingSettings": {
+      "enableExternalSharingModel": true,
+      "enableSecureGuestAccess": false,
+      "enableCommunityUserVisibility": false,
+      "enablePortalUserVisibility": false
+    }
+  },
+  "accountSharing": {
+    "sharingModel": "ReadWrite",
+    "externalSharingModel": "Private"
+  },
+  "licenses": [
+    {
+      "name": "Analytics Cloud Integration User",
+      "total": 2,
+      "used": 2
+    },
+    {
+      "name": "Authenticated Website",
+      "total": 0,
+      "used": 0
+    },
+    {
+      "name": "Authenticated Website",
+      "total": 0,
+      "used": 0
+    },
+    {
+      "name": "Chatter External",
+      "total": 500,
+      "used": 0
+    },
+    {
+      "name": "Chatter Free",
+      "total": 5000,
+      "used": 1
+    },
+    {
+      "name": "Cloud Integration User",
+      "total": 1,
+      "used": 0
+    },
+    {
+      "name": "Customer Community",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Customer Community Login",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Customer Community Plus",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Customer Community Plus Login",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Customer Portal Manager Custom",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Customer Portal Manager Standard",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "External Apps Login",
+      "total": 20,
+      "used": 0
+    },
+    {
+      "name": "External Identity",
+      "total": 7,
+      "used": 0
+    },
+    {
+      "name": "Force.com - App Subscription",
+      "total": 2,
+      "used": 0
+    },
+    {
+      "name": "Force.com - Free",
+      "total": 2,
+      "used": 0
+    },
+    {
+      "name": "Gold Partner",
+      "total": 3,
+      "used": 0
+    },
+    {
+      "name": "High Volume Customer Portal",
+      "total": 0,
+      "used": 0
+    },
+    {
+      "name": "High Volume Customer Portal",
+      "total": 10,
+      "used": 0
+    },
+    {
+      "name": "Identity",
+      "total": 10,
+      "used": 0
+    },
+    {
+      "name": "Partner App Subscription",
+      "total": 2,
+      "used": 0
+    },
+    {
+      "name": "Partner Community",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Partner Community Login",
+      "total": 5,
+      "used": 0
+    },
+    {
+      "name": "Salesforce",
+      "total": 2,
+      "used": 1
+    },
+    {
+      "name": "Salesforce Integration",
+      "total": 1,
+      "used": 0
+    },
+    {
+      "name": "Salesforce Platform",
+      "total": 3,
+      "used": 0
+    },
+    {
+      "name": "Silver Partner",
+      "total": 2,
+      "used": 0
+    },
+    {
+      "name": "Work.com Only",
+      "total": 3,
+      "used": 0
+    },
+    {
+      "name": "XOrg Proxy User",
+      "total": 0,
+      "used": 0
+    }
+  ],
+  "limits": [
+    {
+      "name": "AnalyticsExternalDataSizeMB",
+      "max": 40960,
+      "remaining": 40960
+    },
+    {
+      "name": "CdpAiInferenceApiMonthlyLimit",
+      "max": 500000000,
+      "remaining": 500000000
+    },
+    {
+      "name": "ConcurrentAsyncGetReportInstances",
+      "max": 200,
+      "remaining": 200
+    },
+    {
+      "name": "ConcurrentEinsteinDataInsightsStoryCreation",
+      "max": 5,
+      "remaining": 5
+    },
+    {
+      "name": "ConcurrentEinsteinDiscoveryStoryCreation",
+      "max": 2,
+      "remaining": 2
+    },
+    {
+      "name": "ConcurrentSyncReportRuns",
+      "max": 20,
+      "remaining": 20
+    },
+    {
+      "name": "ContentDistBandwidthLimitMB",
+      "max": 51200,
+      "remaining": 51200
+    },
+    {
+      "name": "ContentDistViewLimit",
+      "max": 50000,
+      "remaining": 50000
+    },
+    {
+      "name": "ContentPublicationLimit",
+      "max": 2500,
+      "remaining": 2500
+    },
+    {
+      "name": "DailyAnalyticsDataflowJobExecutions",
+      "max": 60,
+      "remaining": 60
+    },
+    {
+      "name": "DailyAnalyticsUploadedFilesSizeMB",
+      "max": 51200,
+      "remaining": 51200
+    },
+    {
+      "name": "DailyApexCursorLimit",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyApexCursorRowsLimit",
+      "max": 100000000,
+      "remaining": 100000000
+    },
+    {
+      "name": "DailyApexPCursorLimit",
+      "max": 200000,
+      "remaining": 200000
+    },
+    {
+      "name": "DailyApiRequests",
+      "max": 15000,
+      "remaining": 14983
+    },
+    {
+      "name": "DailyAsyncApexExecutions",
+      "max": 250000,
+      "remaining": 250000
+    },
+    {
+      "name": "DailyAsyncApexTests",
+      "max": 500,
+      "remaining": 500
+    },
+    {
+      "name": "DailyBulkApiBatches",
+      "max": 15000,
+      "remaining": 15000
+    },
+    {
+      "name": "DailyBulkV2QueryFileStorageMB",
+      "max": 976562,
+      "remaining": 976562
+    },
+    {
+      "name": "DailyBulkV2QueryJobs",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyDataCloudCursorLimit",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyDataCloudCursorRowsLimit",
+      "max": 100000000,
+      "remaining": 100000000
+    },
+    {
+      "name": "DailyDataCloudFlexCredits",
+      "max": 2147483647,
+      "remaining": 2147483647
+    },
+    {
+      "name": "DailyDeliveredPlatformEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyDurableGenericStreamingApiEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyDurableStreamingApiEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyEinsteinDataInsightsStoryCreation",
+      "max": 1000,
+      "remaining": 1000
+    },
+    {
+      "name": "DailyEinsteinDiscoveryOptimizationJobRuns",
+      "max": 25,
+      "remaining": 25
+    },
+    {
+      "name": "DailyEinsteinDiscoveryPredictAPICalls",
+      "max": 50000,
+      "remaining": 50000
+    },
+    {
+      "name": "DailyEinsteinDiscoveryPredictionsByCDC",
+      "max": 500000,
+      "remaining": 500000
+    },
+    {
+      "name": "DailyEinsteinDiscoveryStoryCreation",
+      "max": 100,
+      "remaining": 100
+    },
+    {
+      "name": "DailyFunctionsApiCallLimit",
+      "max": 50000,
+      "remaining": 50000
+    },
+    {
+      "name": "DailyGenericStreamingApiEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyMetadataRetrievesWithDependencies",
+      "max": 25,
+      "remaining": 25
+    },
+    {
+      "name": "DailyServiceEmailAgentforceCalls",
+      "max": 5000,
+      "remaining": 5000
+    },
+    {
+      "name": "DailyStandardVolumePlatformEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyStreamingApiEvents",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "DailyWorkflowEmails",
+      "max": 405,
+      "remaining": 405
+    },
+    {
+      "name": "DataStorageMB",
+      "max": 5,
+      "remaining": 5
+    },
+    {
+      "name": "DurableStreamingApiConcurrentClients",
+      "max": 20,
+      "remaining": 20
+    },
+    {
+      "name": "ExternalServicesActiveObjects",
+      "max": 3000,
+      "remaining": 3000
+    },
+    {
+      "name": "ExternalServicesActiveOperations",
+      "max": 3000,
+      "remaining": 3000
+    },
+    {
+      "name": "ExternalServicesObjectProperties",
+      "max": 400000,
+      "remaining": 400000
+    },
+    {
+      "name": "ExternalServicesObjects",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "ExternalServicesOperations",
+      "max": 10000,
+      "remaining": 10000
+    },
+    {
+      "name": "ExternalServicesRegistrations",
+      "max": 700,
+      "remaining": 700
+    },
+    {
+      "name": "FileStorageMB",
+      "max": 20,
+      "remaining": 20
+    },
+    {
+      "name": "HourlyAsyncReportRuns",
+      "max": 1200,
+      "remaining": 1200
+    },
+    {
+      "name": "HourlyDashboardRefreshes",
+      "max": 200,
+      "remaining": 200
+    },
+    {
+      "name": "HourlyDashboardResults",
+      "max": 5000,
+      "remaining": 5000
+    },
+    {
+      "name": "HourlyDashboardStatuses",
+      "max": 999999999,
+      "remaining": 999999999
+    },
+    {
+      "name": "HourlyElevateAsyncReportRuns",
+      "max": 1200,
+      "remaining": 1200
+    },
+    {
+      "name": "HourlyElevateSyncReportRuns",
+      "max": 500,
+      "remaining": 500
+    },
+    {
+      "name": "HourlyLongTermIdMapping",
+      "max": 100000,
+      "remaining": 100000
+    },
+    {
+      "name": "HourlyManagedContentPublicRequests",
+      "max": 50000,
+      "remaining": 50000
+    },
+    {
+      "name": "HourlyODataCallout",
+      "max": 1000,
+      "remaining": 1000
+    },
+    {
+      "name": "HourlyPublishedPlatformEvents",
+      "max": 50000,
+      "remaining": 50000
+    },
+    {
+      "name": "HourlyPublishedStandardVolumePlatformEvents",
+      "max": 1000,
+      "remaining": 1000
+    },
+    {
+      "name": "HourlyShortTermIdMapping",
+      "max": 100000,
+      "remaining": 100000
+    },
+    {
+      "name": "HourlySyncReportRuns",
+      "max": 500,
+      "remaining": 500
+    },
+    {
+      "name": "HourlyTimeBasedWorkflow",
+      "max": 1000,
+      "remaining": 1000
+    },
+    {
+      "name": "MassEmail",
+      "max": 10,
+      "remaining": 10
+    },
+    {
+      "name": "MaxContentDocumentsLimit",
+      "max": 30000000,
+      "remaining": 30000000
+    },
+    {
+      "name": "MonthlyEinsteinDiscoveryStoryCreation",
+      "max": 500,
+      "remaining": 500
+    },
+    {
+      "name": "Package2VersionCreates",
+      "max": 10,
+      "remaining": 10
+    },
+    {
+      "name": "Package2VersionCreatesWithoutValidation",
+      "max": 500,
+      "remaining": 500
+    },
+    {
+      "name": "PermissionSets",
+      "max": 1500,
+      "remaining": 1500
+    },
+    {
+      "name": "PlatformEventTriggersWithParallelProcessing",
+      "max": 5,
+      "remaining": 5
+    },
+    {
+      "name": "PrivateConnectOutboundCalloutHourlyLimitMB",
+      "max": 0,
+      "remaining": 0
+    },
+    {
+      "name": "PublishCallbackUsageInApex",
+      "max": 5242880,
+      "remaining": 5242880
+    },
+    {
+      "name": "ScheduledFlowRunLimit",
+      "max": 250000,
+      "remaining": 250000
+    },
+    {
+      "name": "ScheduledPathRunLimit",
+      "max": 250000,
+      "remaining": 250000
+    },
+    {
+      "name": "SingleEmail",
+      "max": 15,
+      "remaining": 15
+    },
+    {
+      "name": "StreamingApiConcurrentClients",
+      "max": 20,
+      "remaining": 20
+    }
+  ],
+  "templates": [
+    {
+      "publisher": "Salesforce",
+      "templateName": "Build Your Own"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Help Center"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Lightning Out (LWR)"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Customer Account Portal"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Customer Service"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Aloha"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Build Your Own (LWR)"
+    },
+    {
+      "publisher": "Salesforce",
+      "templateName": "Salesforce Tabs + Visualforce"
+    }
+  ],
+  "visibleSites": 0,
+  "metadataTypes": [
+    {
+      "xmlName": "CustomObject",
+      "directoryName": "objects"
+    },
+    {
+      "xmlName": "Flow",
+      "directoryName": "flows"
+    },
+    {
+      "xmlName": "FlowDefinition",
+      "directoryName": "flowDefinitions"
+    },
+    {
+      "xmlName": "ApexClass",
+      "directoryName": "classes"
+    },
+    {
+      "xmlName": "ApexTrigger",
+      "directoryName": "triggers"
+    },
+    {
+      "xmlName": "PermissionSet",
+      "directoryName": "permissionsets"
+    },
+    {
+      "xmlName": "PermissionSetGroup",
+      "directoryName": "permissionsetgroups"
+    },
+    {
+      "xmlName": "CustomSite",
+      "directoryName": "sites"
+    },
+    {
+      "xmlName": "SharingRules",
+      "directoryName": "sharingRules"
+    },
+    {
+      "xmlName": "SharingSet",
+      "directoryName": "sharingSets"
+    },
+    {
+      "xmlName": "DigitalExperienceBundle",
+      "directoryName": "digitalExperiences"
+    },
+    {
+      "xmlName": "Settings",
+      "directoryName": "settings"
+    }
+  ],
+  "visibleCustomObjectDefinitions": 0,
+  "unmanagedApexClassCount": 0,
+  "flowDefinitions": [
+    {
+      "name": "sfdc_default_ReportExport_Protection_Flow",
+      "hasActiveVersion": false
+    }
+  ],
+  "nonProfilePermissionSets": 63,
+  "userRoleCount": 18,
+  "limitations": [
+    "Network SOQL query returned INVALID_TYPE with Digital Experiences disabled; no setting was changed.",
+    "Nominal Developer Edition custom-object limit is documentation-based; exact remaining allocation including deleted/package objects not returned by inspected limits endpoint.",
+    "No deployments, tests, user provisioning, permission changes or site creation/activation attempted.",
+    "Installed REST CLI command is beta; it was used only for bounded read-only inspection, not added to automation.",
+    "Runtime site creation, licence-specific sharing/FLS and production entitlements remain untested."
+  ]
+}

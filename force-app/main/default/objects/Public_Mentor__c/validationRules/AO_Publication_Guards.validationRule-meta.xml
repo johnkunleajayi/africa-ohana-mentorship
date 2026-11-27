@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Publication_Guards</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Publication_Status__c,"Published"),OR(NOT(ISPICKVAL(Source_Contact__r.Mentor_Status__c,"Approved")),ISBLANK(Public_Name__c),ISBLANK(Public_Slug__c),ISBLANK(Consent_Version__c),ISBLANK(Valid_Until__c),Valid_Until__c &lt;= NOW()))</errorConditionFormula>
+    <errorMessage>Publication requires approved mentor, public name/slug, consent version and future expiry.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Cohort_Dates</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Delivery_Model__c,"Cohort"),OR(ISBLANK(Start_Date__c),ISBLANK(End_Date__c)))</errorConditionFormula>
+    <errorMessage>Cohort deliveries require start and end dates.</errorMessage>
+</ValidationRule>

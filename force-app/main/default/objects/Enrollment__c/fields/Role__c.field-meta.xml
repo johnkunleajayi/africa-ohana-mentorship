@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role__c</fullName>
+    <description>MVP specification field; access explicitly classified in internal permission sets.</description>
+    <label>Role</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mentor</fullName>
+                <default>false</default>
+                <label>Mentor</label>
+            </value>
+            <value>
+                <fullName>Mentee</fullName>
+                <default>false</default>
+                <label>Mentee</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

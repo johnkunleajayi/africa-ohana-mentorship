@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AO_Immutable_Delivery_Model</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISNEW()),ISCHANGED(Delivery_Model__c))</errorConditionFormula>
+    <errorMessage>A delivery model cannot be changed after creation.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "targetAlias": "AfricaOhanaDev",
+  "orgId": "00Dg800000TzXnyEAF",
+  "apiVersion": "68.0",
+  "customObjectsVerified": 12,
+  "fieldsVerified": 123,
+  "validationRulesVerified": 64,
+  "relationshipsVerified": 22,
+  "objects": [
+    {
+      "object": "Contact",
+      "fieldsVerified": 13,
+      "internalSharing": "ControlledByParent",
+      "externalSharing": "ControlledByParent"
+    },
+    {
+      "object": "Programme__c",
+      "fieldsVerified": 11,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Enrollment__c",
+      "fieldsVerified": 8,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Mentor_Application__c",
+      "fieldsVerified": 8,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Public_Mentor__c",
+      "fieldsVerified": 11,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Match_Request__c",
+      "fieldsVerified": 8,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Assignment__c",
+      "fieldsVerified": 14,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Agreement_Version__c",
+      "fieldsVerified": 6,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Acceptance__c",
+      "fieldsVerified": 9,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Goal__c",
+      "fieldsVerified": 9,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Goal_Update__c",
+      "fieldsVerified": 6,
+      "internalSharing": "ControlledByParent",
+      "externalSharing": "ControlledByParent"
+    },
+    {
+      "object": "Audit_Event__c",
+      "fieldsVerified": 9,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    },
+    {
+      "object": "Delivery_Intent__c",
+      "fieldsVerified": 11,
+      "internalSharing": "Private",
+      "externalSharing": "Private"
+    }
+  ],
+  "permissions": [
+    {
+      "name": "AO_Programme_Coordinator",
+      "verifiedFlsDecisions": 122,
+      "readableObjects": [
+        "Agreement_Version__c",
+        "Assignment__c",
+        "Enrollment__c",
+        "Match_Request__c",
+        "Mentor_Application__c",
+        "Programme__c",
+        "Public_Mentor__c"
+      ],
+      "writesOrBroadGrants": false
+    },
+    {
+      "name": "AO_Programme_Leadership",
+      "verifiedFlsDecisions": 122,
+      "readableObjects": [
+        "Assignment__c",
+        "Enrollment__c",
+        "Programme__c"
+      ],
+      "writesOrBroadGrants": false
+    },
+    {
+      "name": "AO_Governance_Reviewer",
+      "verifiedFlsDecisions": 122,
+      "readableObjects": [
+        "Acceptance__c",
+        "Agreement_Version__c",
+        "Audit_Event__c"
+      ],
+      "writesOrBroadGrants": false
+    },
+    {
+      "name": "AO_Operations_Monitor",
+      "verifiedFlsDecisions": 122,
+      "readableObjects": [
+        "Delivery_Intent__c"
+      ],
+      "writesOrBroadGrants": false
+    }
+  ],
+  "permissionSetAssignments": 0,
+  "digitalExperiencesEnabled": false,
+  "limitations": [
+    "Role-hierarchy override is not exposed by CustomObject metadata and was not configured.",
+    "Required master-detail FLS is inherited; explicit FLS is unsupported for that one field.",
+    "Salesforce omits false FLS rows; absent rows were verified as no grant, not as an explicit deny.",
+    "No external licences, users, relationship shares or workflows were activated."
+  ]
+}
